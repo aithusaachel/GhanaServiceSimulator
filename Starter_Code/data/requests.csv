@@ -1,0 +1,36 @@
+requestId,arrivalOrder,location,serviceType,urgencyLevel,estimatedMinutes,needsCorrection,notes
+REQ001,1,NIA Office Accra Central,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ002,2,NIA Office Accra Central,GHANA_CARD_REGISTRATION,5,20,false,Elderly applicant needs urgent processing
+REQ003,3,NIA Office Tema,GHANA_CARD_CORRECTION,2,10,true,Wrong date of birth on card
+REQ004,4,NIA Office Accra Central,GHANA_CARD_REGISTRATION,4,18,false,Applicant travelling next week
+REQ005,5,NIA Office Kaneshie,GHANA_CARD_CORRECTION,1,12,true,Name spelling error
+REQ006,6,NIA Office Tema,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ007,7,NIA Office Accra Central,GHANA_CARD_REGISTRATION,4,20,false,Medical emergency needs ID
+REQ008,8,NIA Office Kaneshie,GHANA_CARD_CORRECTION,3,10,true,Missing middle name
+REQ009,9,NIA Office Accra Central,GHANA_CARD_REGISTRATION,1,15,false,Standard new registration
+REQ010,10,NIA Office Tema,GHANA_CARD_REGISTRATION,2,12,false,Student registration
+REQ011,11,NIA Office Accra Central,GHANA_CARD_CORRECTION,5,20,true,Wrong region of origin
+REQ012,12,NIA Office Kaneshie,GHANA_CARD_REGISTRATION,3,15,false,Standard new registration
+REQ013,13,NIA Office Accra Central,GHANA_CARD_REGISTRATION,4,18,false,Applicant needs card for job application deadline
+REQ014,14,NIA Office Tema,GHANA_CARD_CORRECTION,2,10,true,Incorrect gender on card
+REQ015,15,NIA Office Accra Central,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ016,16,NIA Office Kaneshie,GHANA_CARD_REGISTRATION,5,20,false,Disabled applicant
+REQ017,17,NIA Office Accra Central,GHANA_CARD_CORRECTION,1,12,true,Missing signature
+REQ018,18,NIA Office Tema,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ019,19,NIA Office Accra Central,GHANA_CARD_REGISTRATION,4,18,false,Applicant has court date tomorrow
+REQ020,20,NIA Office Kaneshie,GHANA_CARD_REGISTRATION,2,10,false,Standard new registration
+REQ021,21,NIA Office Accra Central,GHANA_CARD_CORRECTION,3,15,true,Wrong hometown listed
+REQ022,22,NIA Office Tema,GHANA_CARD_REGISTRATION,1,12,false,Standard new registration
+REQ023,23,NIA Office Accra Central,GHANA_CARD_REGISTRATION,5,20,false,Pregnant woman priority
+REQ024,24,NIA Office Kaneshie,GHANA_CARD_CORRECTION,2,10,true,Photo quality rejected
+REQ025,25,NIA Office Accra Central,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ026,26,NIA Office Tema,GHANA_CARD_REGISTRATION,4,18,false,Applicant needs card for visa application
+REQ027,27,NIA Office Accra Central,GHANA_CARD_REGISTRATION,2,12,false,Standard new registration
+REQ028,28,NIA Office Kaneshie,GHANA_CARD_REGISTRATION,3,15,false,Standard new registration
+REQ029,29,NIA Office Accra Central,GHANA_CARD_CORRECTION,1,10,true,Fingerprint recapture needed
+REQ030,30,NIA Office Tema,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
+REQ031,31,NIA Office Accra Central,GHANA_CARD_REGISTRATION,5,20,false,Elderly applicant cannot stand long
+REQ032,32,NIA Office Kaneshie,GHANA_CARD_REGISTRATION,2,12,false,Standard new registration
+REQ033,33,NIA Office Accra Central,GHANA_CARD_REGISTRATION,4,18,false,Applicant needs card for bank account
+REQ034,34,NIA Office Tema,GHANA_CARD_CORRECTION,2,10,true,Wrong district of residence
+REQ035,35,NIA Office Accra Central,GHANA_CARD_REGISTRATION,2,15,false,Standard new registration
